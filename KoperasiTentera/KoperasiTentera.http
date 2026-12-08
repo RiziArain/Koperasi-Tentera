@@ -1,0 +1,6 @@
+@KoperasiTentera_HostAddress = http://localhost:5152
+
+GET {{KoperasiTentera_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

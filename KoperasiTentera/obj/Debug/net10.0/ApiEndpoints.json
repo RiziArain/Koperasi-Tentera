@@ -1,0 +1,242 @@
+[
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "AcceptPrivacyPolicy",
+    "RelativePath": "api/registration/AcceptPrivacyPolicy",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "KoperasiTentera.Models.DTOs.Registration.AcceptPrivacyPolicyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KoperasiTentera.Models.DTOs.Registration.AcceptPrivacyPolicyResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "CheckICNumber",
+    "RelativePath": "api/registration/CheckICNumber",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "KoperasiTentera.Models.DTOs.Registration.CheckIcNumberRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "RegistrationStart",
+    "RelativePath": "api/registration/RegistrationStart",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "KoperasiTentera.Models.DTOs.Registration.StartRegistrationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "SendEmailOtp",
+    "RelativePath": "api/registration/SendEmailOTP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "KoperasiTentera.Models.DTOs.Registration.SendMobileOtpRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KoperasiTentera.Models.DTOs.Registration.SendMobileOtpResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "SendOTPOnMobileNumber",
+    "RelativePath": "api/registration/SendOTPOnMobileNumber",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "KoperasiTentera.Models.DTOs.Registration.SendMobileOtpRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KoperasiTentera.Models.DTOs.Registration.SendMobileOtpResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "SetSecretPIN",
+    "RelativePath": "api/registration/SetSecretPIN",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "KoperasiTentera.Models.DTOs.Registration.SetPinRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KoperasiTentera.Models.DTOs.Registration.SetPinResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "VerifyEmailOtp",
+    "RelativePath": "api/registration/VerifyEmailOTP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "KoperasiTentera.Models.DTOs.Registration.VerifyMobileOtpRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KoperasiTentera.Models.DTOs.Registration.VerifyMobileOtpResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "VerifyFacialRecognition",
+    "RelativePath": "api/registration/VerifyFacialRecognition",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "RegistrationId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "FaceImage",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KoperasiTentera.Models.DTOs.Registration.VerifyFaceResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.RegistrationController",
+    "Method": "VerifyMobileOtp",
+    "RelativePath": "api/registration/VerifyMobileOTP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "KoperasiTentera.Models.DTOs.Registration.VerifyMobileOtpRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KoperasiTentera.Models.DTOs.Registration.VerifyMobileOtpResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KoperasiTentera.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[KoperasiTentera.WeatherForecast, KoperasiTentera, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
